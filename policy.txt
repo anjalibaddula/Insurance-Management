@@ -1,5 +1,6 @@
 policy information
 Policy Duration: 2 Years
-Coverage Amount: 500000
+Coverage Amount: 1000000
+
 
 
